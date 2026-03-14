@@ -7,7 +7,7 @@ import {
     BookOpen,
     FileText
 } from 'lucide-react';
-import logo from '../../assets/logo.png';
+
 
 interface SidebarProps {
     isOpen: boolean;
@@ -41,9 +41,10 @@ export const Sidebar: React.FC<SidebarProps> = ({ isOpen, onClose }) => {
           ${isOpen ? 'translate-x-0 shadow-2xl' : '-translate-x-full lg:translate-x-0'}
         `}
             >
-                {/* Branding/Logo Area */}
                 <div className="py-7 px-6 flex items-center gap-3">
-                    <img src={logo} alt="Logo" className="w-10 h-10 object-contain" />
+                    <div className="w-10 h-10 rounded-xl bg-primary-600 flex items-center justify-center text-white font-black text-lg shadow-lg shadow-primary-200 ring-4 ring-primary-50">
+                        CS
+                    </div>
                     <span className="font-bold text-gray-900 tracking-tight text-lg">CS Academic</span>
                 </div>
 
